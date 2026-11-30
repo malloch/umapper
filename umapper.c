@@ -193,7 +193,7 @@ int main(int argc, char * argv[])
             mpr_map map = mpr_map_new(num_sigs - 1, srcs, 1, &dst);
             // check for properties
             while (++optind < argc) {
-                printf("setting prop '%s' to '%s'\n", argv[optind] + 1, argv[optind + 1]);
+                printf("setting prop '%s' to '%s'\n", argv[optind], argv[optind + 1]);
                 char *propname = argv[optind];
                 if (propname && propname[0] == '@')
                     mpr_obj_set_prop(map, MPR_PROP_UNKNOWN, propname + 1, 1, 's',
